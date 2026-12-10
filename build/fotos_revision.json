@@ -1,0 +1,3492 @@
+{
+  "fotosFuente": "data/fotos/jugadores_con_foto.csv",
+  "idsFuente": "data/fotos/lista_salida_fide.csv",
+  "listaRatings": "FIDE 11/2026",
+  "participantesListaSalida": 518,
+  "jugadores": 341,
+  "fotos": 398,
+  "conId": 341,
+  "sinCoincidencia": [],
+  "ambiguos": [],
+  "conTitulo": 29,
+  "ausentesEnListaDeRatings": [
+    {
+      "nombre": "Agustin Ignacio Marquez Moraga",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3494420",
+      "nota": "Está en la lista de salida con este FIDE ID, pero no figura en la lista de ratings de noviembre 2026 que usa la app."
+    }
+  ],
+  "jugadoresDetalle": [
+    {
+      "nombre": "Micaela Agustina Montiel Marin",
+      "nombreSalida": "Montiel Marin, Micaela Agustina",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "169250",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 3
+    },
+    {
+      "nombre": "Candela Rojo Lynch",
+      "nombreSalida": "Rojo Lynch, Candela",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "197742",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Mia Morena Alvarez",
+      "nombreSalida": "Alvarez, Mia Morena",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "20030401",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Hebe Cardenas",
+      "nombreSalida": "Cardenas, Hebe",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "20028016",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Agustin Avila",
+      "nombreSalida": "Avila, Agustin",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14",
+      "fideId": "20059388",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Letizia Bernachi Menacho",
+      "nombreSalida": "Bernachi Menacho, Letizia",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3339440",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Caely El Hage Serrano",
+      "nombreSalida": "El Hage Serrano, Caely",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3318389",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Valeska Tiana Solari Quelali",
+      "nombreSalida": "Solari Quelali, Valeska Tiana",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3339785",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Jose Damir Ruiz Achacollo",
+      "nombreSalida": "Ruiz Achacollo, Jose Damir",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-10",
+      "fideId": "3353311",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Flora Ferreira Sarmento",
+      "nombreSalida": "Sarmento, Flora Ferreira",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "44744960",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maria Eduarda Tischler Lema Garcia",
+      "nombreSalida": "Tischler Lema Garcia, Maria Eduarda",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "324104401",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lana De Aragao Cordeiro",
+      "nombreSalida": "Cordeiro, Lana De Aragao",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "538036576",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Francisco Passos Costa",
+      "nombreSalida": "Costa, Francisco Passos",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14",
+      "fideId": "44757115",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Susana Gonzalez Lagos",
+      "nombreSalida": "Gonzalez Lagos, Susana",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3466353",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Antonia Valentina Saa Manriquez",
+      "nombreSalida": "Saa Manriquez, Antonia Valentina",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3469565",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Franco Alessandro Escobar Castro",
+      "nombreSalida": "Escobar Castro, Franco Alessandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3475255",
+      "titulos": [],
+      "fotos": 4
+    },
+    {
+      "nombre": "Aaron Joshua Barriga Vera",
+      "nombreSalida": "Barriga Vera, Aaron Joshua",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3889467",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Sara Lucia Garcia Tabares",
+      "nombreSalida": "Garcia Tabares, Sara Lucia",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "144452454",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Isabella Lopez Jimenez",
+      "nombreSalida": "Lopez Jimenez, Isabella",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "144481136",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jacobo Navarro Espana",
+      "nombreSalida": "Navarro Espana, Jacobo",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-8",
+      "fideId": "144446900",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alejandro Emanuel Avendano Cruz",
+      "nombreSalida": "Avendano Cruz, Alejandro Emanuel",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-12",
+      "fideId": "144433824",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Salome Chamba Guerrero",
+      "nombreSalida": "Chamba Guerrero, Salome",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3639169",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Amelia Elizabeth Ng Parra",
+      "nombreSalida": "Ng Parra, Amelia Elizabeth",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3661989",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Borys Eduardo Chipe Guerrero",
+      "nombreSalida": "Chipe Guerrero, Borys Eduardo",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-8",
+      "fideId": "3663418",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Adrian Josue Serrano Arevalo",
+      "nombreSalida": "Serrano Arevalo, Adrian Josue",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10",
+      "fideId": "3665224",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fiorella Allegra Mayeregger Gonzalez",
+      "nombreSalida": "Mayeregger Gonzalez, Fiorella Allegra",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3708845",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Pilar Alejandra Vazquez Fleita",
+      "nombreSalida": "Vazquez Fleita, Pilar Alejandra",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3714527",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Enzo Mathias Vinales Gonzalez",
+      "nombreSalida": "Vinales Gonzalez, Enzo Mathias",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-14",
+      "fideId": "3710211",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Luciana Andrea Arenas Lavado",
+      "nombreSalida": "Arenas Lavado, Luciana Andrea",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3851044",
+      "titulos": [
+        "WFM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Joe Goldtie Marshall Moscoso Tellez",
+      "nombreSalida": "Moscoso Tellez, Joe Goldtie Marshall",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12",
+      "fideId": "3882594",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Evangelina Polito",
+      "nombreSalida": "Polito, Evangelina",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3029220",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucia Suarez",
+      "nombreSalida": "Suarez, Lucia",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3030652",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Clara Porteiro",
+      "nombreSalida": "Porteiro, Clara",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3028879",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jose Carlos Marin Poveda",
+      "nombreSalida": "Marin Poveda, Jose Carlos",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3486648",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Caleb Elias Hussin Gualberto",
+      "nombreSalida": "Gualberto, Caleb Elias Hussin",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10",
+      "fideId": "538062828",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Eduardo Gabriel Medina Munoz",
+      "nombreSalida": "Medina Munoz, Eduardo Gabriel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3494233",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Salvador Gaspar Morales Bradasic",
+      "nombreSalida": "Morales Bradasic, Salvador Gaspar",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3475069",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucas Inaki Carmona Jimenez",
+      "nombreSalida": "Carmona Jimenez, Lucas Inaki",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3487512",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Bussenius Adolfssen",
+      "nombreSalida": "Bussenius Adolfssen, Sebastian",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3475204",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Angel Ariel Caycho Cordova",
+      "nombreSalida": "Caycho Cordova, Angel Ariel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10",
+      "fideId": "81460201",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Dante Maximo Briones Villavicencio",
+      "nombreSalida": "Briones Villavicencio, Dante Maximo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3473104",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Diego R Chahuares Chahuaylla",
+      "nombreSalida": "Chahuaylla, Diego R Chahuares",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10",
+      "fideId": "44756763",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Oliver Paniza Guillaume",
+      "nombreSalida": "Guillaume, Oliver Paniza",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10",
+      "fideId": "538028387",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rodrigo Limachi",
+      "nombreSalida": "Limachi, Rodrigo",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-12",
+      "fideId": "3370062",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gael Alejandro Castro Hinojosa",
+      "nombreSalida": "Castro Hinojosa, Gael Alejandro",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12",
+      "fideId": "3870740",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "David Alonso Diaz Rosas",
+      "nombreSalida": "Diaz Rosas, David Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3478009",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alvaro Escobar",
+      "nombreSalida": "Escobar, Alvaro",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20028032",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristobal Edu Quispe Sanchez",
+      "nombreSalida": "Quispe Sanchez, Cristobal Edu",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12",
+      "fideId": "3894649",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Facundo Flores Gilvonio",
+      "nombreSalida": "Flores Gilvonio, Facundo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12",
+      "fideId": "81419406",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Felipe Principe",
+      "nombreSalida": "Principe, Felipe",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20043988",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Bryan James Loayza Rivera",
+      "nombreSalida": "Loayza Rivera, Bryan James",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12",
+      "fideId": "81414013",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Elian Francisco Rodriguez",
+      "nombreSalida": "Rodriguez, Elian Francisco",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20037112",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Marcelo Alejandro Leith Acosta",
+      "nombreSalida": "Leith Acosta, Marcelo Alejandro",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-12",
+      "fideId": "3713911",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gabriel Eduardo Gonzalez Lopez",
+      "nombreSalida": "Gonzalez Lopez, Gabriel Eduardo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3484734",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joaquin Panta",
+      "nombreSalida": "Panta, Joaquin",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20043961",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Bastian Rodriguez",
+      "nombreSalida": "Rodriguez, Bastian",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "20019114",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alejandro Pauler Chen Jara",
+      "nombreSalida": "Chen Jara, Alejandro Pauler",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-12",
+      "fideId": "3721159",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Sebastian Castro Herrera",
+      "nombreSalida": "Castro Herrera, Juan Sebastian",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-12",
+      "fideId": "144404433",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Esquibel",
+      "nombreSalida": "Esquibel, Juan",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-12",
+      "fideId": "3030563",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Arthur Batuli De Andrade",
+      "nombreSalida": "De Andrade, Arthur Batuli",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12",
+      "fideId": "22789820",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Vicente Alonso Sandoval Ruiz",
+      "nombreSalida": "Sandoval Ruiz, Vicente Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3479552",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jose Eduardo Sanchez Pino",
+      "nombreSalida": "Sanchez Pino, Jose Eduardo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3484955",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Franco Leonardo Montano Cardozo",
+      "nombreSalida": "Montano Cardozo, Franco Leonardo",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-12",
+      "fideId": "3335852",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Elian Jairo Flores Vallejos",
+      "nombreSalida": "Flores Vallejos, Elian Jairo",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-12",
+      "fideId": "3368475",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gaspar Facundo Saa Manriquez",
+      "nombreSalida": "Saa Manriquez, Gaspar Facundo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3469573",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Renato M P N Branco Bortoletto",
+      "nombreSalida": "Branco Bortoletto, Renato M P N",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12",
+      "fideId": "22785671",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mateo Gabriel Vergara Tabilo",
+      "nombreSalida": "Vergara Tabilo, Mateo Gabriel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3485552",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Bohong Lin Chen",
+      "nombreSalida": "Lin Chen, Bohong",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3477088",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joaquin Andres Cifuentes Westhoff",
+      "nombreSalida": "Cifuentes Westhoff, Joaquin Andres",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3491757",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Damian Alonso Munoz Briones",
+      "nombreSalida": "Munoz Briones, Damian Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3485544",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Diego Alejandro Sotolongo Caulineau",
+      "nombreSalida": "Sotolongo Caulineau, Diego Alejandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3493547",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Felipe Capello",
+      "nombreSalida": "Capello, Felipe",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20042477",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tiam Lautaro Maturana Cortes",
+      "nombreSalida": "Maturana Cortes, Tiam Lautaro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3491811",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Ignacio Silva Cancino",
+      "nombreSalida": "Silva Cancino, Sebastian Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3486265",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cyrano Esteban",
+      "nombreSalida": "Esteban, Cyrano",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20057318",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Williams Andres Fuentes Escobar",
+      "nombreSalida": "Fuentes Escobar, Williams Andres",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3493750",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Anibal Esteban Bizama Torres",
+      "nombreSalida": "Bizama Torres, Anibal Esteban",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3478890",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "David Luis Fuenzalida Soto",
+      "nombreSalida": "Fuenzalida Soto, David Luis",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3490599",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gabriel Elias Irribarra Montero",
+      "nombreSalida": "Irribarra Montero, Gabriel Elias",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3479080",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ana Lucia Ninahuanca Salazar",
+      "nombreSalida": "Ninahuanca Salazar, Ana Lucia",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3897818",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Danya Alexia Zuniga Ugarte",
+      "nombreSalida": "Zuniga Ugarte, Danya Alexia",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81400985",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luana Meneses Vertiz",
+      "nombreSalida": "Meneses Vertiz, Luana",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81418337",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Marie Jane Pusarico Garcia",
+      "nombreSalida": "Pusarico Garcia, Marie Jane",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3341330",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Hanny Elisabeth Killari Cordero Garcia",
+      "nombreSalida": "Cordero Garcia, Hanny Elisabeth Killari",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81436912",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lorena Christiane Guzman Tovar",
+      "nombreSalida": "Guzman Tovar, Lorena Christiane",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81467605",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lara Meneses Vertiz",
+      "nombreSalida": "Meneses Vertiz, Lara",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81418329",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sara Antonia Opazo Barrientos",
+      "nombreSalida": "Opazo Barrientos, Sara Antonia",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3488799",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fernanda Andrea Arevalo Bahamondez",
+      "nombreSalida": "Arevalo Bahamondez, Fernanda Andrea",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3486230",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fernanda Antonella Salazar Nieto",
+      "nombreSalida": "Salazar Nieto, Fernanda Antonella",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3465780",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Kirsten Ivana Veizaga Mamani",
+      "nombreSalida": "Veizaga Mamani, Kirsten Ivana",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3343480",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Angela Fernanda Puma Lezama",
+      "nombreSalida": "Puma Lezama, Angela Fernanda",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "81404590",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Catarina Monteiro Machado",
+      "nombreSalida": "Machado, Catarina Monteiro",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "22770224",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Hannah Letizia Margaret Chavez Campos",
+      "nombreSalida": "Chavez Campos, Hannah Letizia Margaret",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "81432640",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Janis Ariane Morrison Martinez",
+      "nombreSalida": "Morrison Martinez, Janis Ariane",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3460541",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucia Belen Izaguirre",
+      "nombreSalida": "Izaguirre, Lucia Belen",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "169234",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Jazmin Donda",
+      "nombreSalida": "Donda, Jazmin",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "197564",
+      "titulos": [
+        "WFM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Emma Costabel",
+      "nombreSalida": "Costabel, Emma",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3014258",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Yessica Belen Araca Lopez",
+      "nombreSalida": "Araca Lopez, Yessica Belen",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3347737",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Victoria Cegarra Ruiz",
+      "nombreSalida": "Cegarra Ruiz, Victoria",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3472299",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gabriel Omar Rueda Ahumada",
+      "nombreSalida": "Rueda Ahumada, Gabriel Omar",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-14",
+      "fideId": "4496329",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Christian Jesus Paredes Minaya",
+      "nombreSalida": "Paredes Minaya, Christian Jesus",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "3865746",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Alfonso Rubio Bascur",
+      "nombreSalida": "Rubio Bascur, Sebastian Alfonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3464687",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "John Arick Rojas Raraz",
+      "nombreSalida": "Rojas Raraz, John Arick",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "81426992",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Daniel Bordeu Korsikova",
+      "nombreSalida": "Bordeu Korsikova, Daniel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3457303",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Camilo Loskin",
+      "nombreSalida": "Loskin, Camilo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14",
+      "fideId": "20025106",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gael Marbel Cortez Chuviru",
+      "nombreSalida": "Cortez Chuviru, Gael Marbel",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-14",
+      "fideId": "3333728",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Daza Francisco Ricardo Beltran",
+      "nombreSalida": "Beltran, Daza Francisco Ricardo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3483118",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Matias Michel Villablanca Galindo",
+      "nombreSalida": "Villablanca Galindo, Matias Michel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3484530",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Pablo Ignacio Carvajal Nunez",
+      "nombreSalida": "Carvajal Nunez, Pablo Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3488306",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucas Benjamin Arias Mora",
+      "nombreSalida": "Arias Mora, Lucas Benjamin",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3490610",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Vicente Opazo Aravena",
+      "nombreSalida": "Opazo Aravena, Vicente",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3473139",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Yoshua Marcelo Vasquez Florez",
+      "nombreSalida": "Vasquez Florez, Yoshua Marcelo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3849120",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Leon Marchant Escobar",
+      "nombreSalida": "Marchant Escobar, Leon",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3474887",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Yorber Santiago Valero Reyes",
+      "nombreSalida": "Valero Reyes, Yorber Santiago",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3489493",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Gabriel Alejandro Oyarzun Nunez",
+      "nombreSalida": "Oyarzun Nunez, Gabriel Alejandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3486664",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Eduardo Daniel Elgueta Silva",
+      "nombreSalida": "Elgueta Silva, Eduardo Daniel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3483738",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Facundo Quinteros Dabat",
+      "nombreSalida": "Quinteros Dabat, Facundo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3456668",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jorge Isaac Contreras Urango",
+      "nombreSalida": "Contreras Urango, Jorge Isaac",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-16",
+      "fideId": "144471548",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Valentin Alejandro Flores Diaz",
+      "nombreSalida": "Flores Diaz, Valentin Alejandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3482995",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Santiago Muza Godoy",
+      "nombreSalida": "Muza Godoy, Santiago",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3485994",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Gonzalo Alonso Rodriguez Arellano",
+      "nombreSalida": "Rodriguez Arellano, Gonzalo Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3473813",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Lucas Gaspar Valdes Berdichewsky",
+      "nombreSalida": "Valdes Berdichewsky, Lucas Gaspar",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3458598",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Franco Lopez Maffia",
+      "nombreSalida": "Lopez Maffia, Franco",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "20002475",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Arturo Eduardo Caceres Benitez",
+      "nombreSalida": "Caceres Benitez, Arturo Eduardo",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-18",
+      "fideId": "3710769",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Julian De Oliveira",
+      "nombreSalida": "De Oliveira, Julian",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-16",
+      "fideId": "3028569",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Abraham Agustin Oliva Quiero",
+      "nombreSalida": "Oliva Quiero, Abraham Agustin",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3477789",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Pablo Canala Echevarria Vertiz",
+      "nombreSalida": "Canala Echevarria Vertiz, Juan Pablo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "81421222",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Diego Alonso Yucra Valdes",
+      "nombreSalida": "Yucra Valdes, Diego Alonso",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-18",
+      "fideId": "3333264",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ezequiel Amarilla Ettiene",
+      "nombreSalida": "Amarilla Ettiene, Ezequiel",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-18",
+      "fideId": "3708403",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Francisco Javier Correa Diaz",
+      "nombreSalida": "Correa Diaz, Francisco Javier",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3469905",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tomas Cristobal Vega Martinez",
+      "nombreSalida": "Vega Martinez, Tomas Cristobal",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3449122",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Javid Kjavik Ordonez Vergara",
+      "nombreSalida": "Ordonez Vergara, Javid Kjavik",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-18",
+      "fideId": "144494440",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Matias Vicente Candia Gomez",
+      "nombreSalida": "Candia Gomez, Matias Vicente",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3456510",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alex Fernando Rivadeneira Zuniga",
+      "nombreSalida": "Rivadeneira Zuniga, Alex Fernando",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3485625",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Juan Carlos Rugero Gomez",
+      "nombreSalida": "Rugero Gomez, Juan Carlos",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3481042",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luca Jesus Bona",
+      "nombreSalida": "Bona, Luca Jesus",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "198293",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Enzo Joaquin Ricouz Vasquez",
+      "nombreSalida": "Ricouz Vasquez, Enzo Joaquin",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3434729",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Diego Binimelis Barahona",
+      "nombreSalida": "Binimelis Barahona, Diego",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3468038",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Andres Seguel Caro",
+      "nombreSalida": "Seguel Caro, Andres",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3453910",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mauricio Ignacio Rey Mir",
+      "nombreSalida": "Rey Mir, Mauricio Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3481239",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Matheus Machado Goncalves",
+      "nombreSalida": "Goncalves, Matheus Machado",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-18",
+      "fideId": "44704224",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Eduardo Alvarado Lillo",
+      "nombreSalida": "Alvarado Lillo, Sebastian Eduardo",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3470210",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Agustin Ignacio Marquez Moraga",
+      "nombreSalida": "Marquez Moraga, Agustin Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3494420",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Gaspar Samuel Orellana Flores",
+      "nombreSalida": "Orellana Flores, Gaspar Samuel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3480232",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alvaro Joaquin Alvarez Saldivia",
+      "nombreSalida": "Alvarez Saldivia, Alvaro Joaquin",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3481492",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Christopher Munoz Ramos",
+      "nombreSalida": "Munoz Ramos, Christopher",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3439615",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mateo Henry Palomino Quispe",
+      "nombreSalida": "Palomino Quispe, Mateo Henry",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18",
+      "fideId": "3851419",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Adolfo Paris",
+      "nombreSalida": "Paris, Adolfo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "20001894",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Odalys Lisbeth Calderon Guerra",
+      "nombreSalida": "Calderon Guerra, Odalys Lisbeth",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3636097",
+      "titulos": [
+        "WFM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Noa Miranda Iubini",
+      "nombreSalida": "Miranda Iubini, Noa",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3457656",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Emilia Esperanza Alarcon Diaz",
+      "nombreSalida": "Alarcon Diaz, Emilia Esperanza",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3473287",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristhian Yamil Reyes Zavaleta",
+      "nombreSalida": "Reyes Zavaleta, Cristhian Yamil",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3844340",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Matias Khaleb Montano Velasco",
+      "nombreSalida": "Montano Velasco, Matias Khaleb",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16",
+      "fideId": "3634663",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Javier Kazuo Takahashi Guevara",
+      "nombreSalida": "Takahashi Guevara, Javier Kazuo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3880486",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Esther Raquel Esteban Castro",
+      "nombreSalida": "Esteban Castro, Esther Raquel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3880737",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maria Belen Carvajal Mendoza",
+      "nombreSalida": "Carvajal Mendoza, Maria Belen",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3334724",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Daiana Antuaneth Napan Villamares",
+      "nombreSalida": "Napan Villamares, Daiana Antuaneth",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "81437862",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Alisson Jordana Garay Huillca",
+      "nombreSalida": "Garay Huillca, Alisson Jordana",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3645002",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Arthur Botezeli Dorneles",
+      "nombreSalida": "Dorneles, Arthur Botezeli",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12",
+      "fideId": "44728611",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alfonso Uzcudun",
+      "nombreSalida": "Uzcudun, Alfonso",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20027494",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rihanna Irina Rojas Salas",
+      "nombreSalida": "Rojas Salas, Rihanna Irina",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3839850",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucero Maribel Gomez Monteverde",
+      "nombreSalida": "Gomez Monteverde, Lucero Maribel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "81454589",
+      "titulos": [],
+      "fotos": 3
+    },
+    {
+      "nombre": "Juan Eduardo Ramos Barriga",
+      "nombreSalida": "Ramos Barriga, Juan Eduardo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81404832",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "David Remar Garay",
+      "nombreSalida": "Remar Garay, David",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81458720",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lis Yumi Yoshida Maset",
+      "nombreSalida": "Maset, Lis Yumi Yoshida",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "44758081",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jarely Katty Rojas Raraz",
+      "nombreSalida": "Rojas Raraz, Jarely Katty",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "81427000",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tobias Passmore Bowman",
+      "nombreSalida": "Passmore Bowman, Tobias",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3459926",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Thiago Andres Corrales Huaman",
+      "nombreSalida": "Corrales Huaman, Thiago Andres",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10",
+      "fideId": "81444702",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tiago Daniel Morante Bautista",
+      "nombreSalida": "Morante Bautista, Tiago Daniel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "81410182",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Miguel Michels Da Silva",
+      "nombreSalida": "Da Silva, Miguel Michels",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-16",
+      "fideId": "22784284",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristobal Giuliano Tapia Figueroa",
+      "nombreSalida": "Tapia Figueroa, Cristobal Giuliano",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3477150",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Gabriel Adolfo Merca Alvarado",
+      "nombreSalida": "Merca Alvarado, Gabriel Adolfo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "81420099",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jesus Nabih Pinto Vera",
+      "nombreSalida": "Pinto Vera, Jesus Nabih",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3884783",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Fernando Enrique Gil Chacon",
+      "nombreSalida": "Gil Chacon, Fernando Enrique",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-16",
+      "fideId": "3880257",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Benjamin Ignacio Medina Castillo",
+      "nombreSalida": "Medina Castillo, Benjamin Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3468674",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Javier Alonso Arias Diaz",
+      "nombreSalida": "Arias Diaz, Javier Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3441318",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Icker Aldair Alarcon Vega",
+      "nombreSalida": "Alarcon Vega, Icker Aldair",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16",
+      "fideId": "3643131",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Suraj Sriram Nandwani Narwani",
+      "nombreSalida": "Nandwani Narwani, Suraj Sriram",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3465195",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Daniel Alonso Allende Munoz",
+      "nombreSalida": "Allende Munoz, Daniel Alonso",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3462153",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fagner Morel Matos",
+      "nombreSalida": "Matos, Fagner Morel",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-16",
+      "fideId": "538025744",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alessandro Jair Cardenas Huachaca",
+      "nombreSalida": "Cardenas Huachaca, Alessandro Jair",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3845133",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tomas Marco Ale San Martin Duran",
+      "nombreSalida": "San Martin Duran, Tomas Marco Ale",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3469581",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Matias Ignacio Santibanez Diaz",
+      "nombreSalida": "Santibanez Diaz, Matias Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3491803",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Christopher Adrian Quispe Sanchez",
+      "nombreSalida": "Quispe Sanchez, Christopher Adrian",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "81415133",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Benjamin Andres Calbun Millacahuin",
+      "nombreSalida": "Calbun Millacahuin, Benjamin Andres",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3470806",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Benjamin Lautaro Nunez Fuentealba",
+      "nombreSalida": "Nunez, Fuentealba. Benjamin Lautaro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3485277",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Thomas Esteban Ruiz Forero",
+      "nombreSalida": "Ruiz Forero, Thomas Esteban",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-14",
+      "fideId": "144493371",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ian Andres Llanos Toro",
+      "nombreSalida": "Llanos Toro, Ian Andres",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3471772",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Oscar Ignacio Cardenas Ruiz",
+      "nombreSalida": "Cardenas Ruiz, Oscar Ignacio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3486303",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Nicolas Gabriel Rojas Linares",
+      "nombreSalida": "Rojas Linares, Nicolas Gabriel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18",
+      "fideId": "3859096",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maximiliano Donoso Aguirre",
+      "nombreSalida": "Donoso Aguirre, Maximiliano",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3458920",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Santiago David Amadei",
+      "nombreSalida": "Amadei, Santiago David",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "20035659",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Fabiana Gomez Gonzales",
+      "nombreSalida": "Gomez Gonzales, Fabiana",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3860191",
+      "titulos": [
+        "WFM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mateo Speisky",
+      "nombreSalida": "Speisky, Mateo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-16",
+      "fideId": "20042213",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Adriano Jaffet Levano Loayza",
+      "nombreSalida": "Levano Loayza, Adriano Jaffet",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3865584",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jordy Alexander Sozoranga Barahona",
+      "nombreSalida": "Sozoranga Barahona, Jordy Alexander",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16",
+      "fideId": "3637972",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luana Felipe Simoncini",
+      "nombreSalida": "Simoncini, Luana Felipe",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "44723342",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luciana Victoria Silva Honores",
+      "nombreSalida": "Silva Honores, Luciana Victoria",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3863280",
+      "titulos": [],
+      "fotos": 3
+    },
+    {
+      "nombre": "Alyssa Christina Lucia Paredes Minaya",
+      "nombreSalida": "Paredes Minaya, Alyssa Christina Lucia",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3881377",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Antonia Liliana Silva Honorato",
+      "nombreSalida": "Silva Honorato, Antonia Liliana",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3478696",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ana Paula Ramirez Bentos",
+      "nombreSalida": "Ramirez Bentos, Ana Paula",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3720152",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Leonardo Espinha Alonso",
+      "nombreSalida": "Alonso, Leonardo Espinha",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12",
+      "fideId": "22782818",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joaquin Lino Prieto",
+      "nombreSalida": "Lino Prieto, Joaquin",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-12",
+      "fideId": "3650405",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Adamaris Luciana Machacca Mina",
+      "nombreSalida": "Machacca Mina, Adamaris Luciana",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3860957",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 2
+    },
+    {
+      "nombre": "Dante Ivan Vilca Contreras",
+      "nombreSalida": "Vilca Contreras, Dante Ivan",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "3853900",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Facundo Simbler",
+      "nombreSalida": "Simbler, Facundo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14",
+      "fideId": "20005784",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Angel Fernando Prado Delgado",
+      "nombreSalida": "Prado Delgado, Angel Fernando",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10",
+      "fideId": "3671364",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Federico Tomas Saa Manriquez",
+      "nombreSalida": "Saa Manriquez, Federico Tomas",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3459047",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Julieta Castro Munoz",
+      "nombreSalida": "Castro Munoz, Julieta",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3451771",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristobal Gabriel Quintullanca Barria",
+      "nombreSalida": "Quintullanca Barria, Cristobal Gabriel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3488926",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gabriel Reykjavil Nina Coa",
+      "nombreSalida": "Nina Coa, Gabriel Reykjavil",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "3829480",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gonzalo Matias Villaverde Salas",
+      "nombreSalida": "Villaverde Salas, Gonzalo Matias",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3873293",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jorge Maximilian Guerra Mansilla",
+      "nombreSalida": "Guerra Mansilla, Jorge Maximilian",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3456536",
+      "titulos": [
+        "CM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Vicente Obando Gonzalez",
+      "nombreSalida": "Obando Gonzalez, Vicente",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-18",
+      "fideId": "3475140",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ayme Maravi Ceron",
+      "nombreSalida": "Maravi Ceron, Ayme",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3836223",
+      "titulos": [
+        "WFM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alma Camila Palma Franco",
+      "nombreSalida": "Palma Franco, Alma Camila",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3646831",
+      "titulos": [
+        "WCM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Amanda Codogno Laurindo",
+      "nombreSalida": "Laurindo, Amanda Codogno",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "538063212",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Felipe Perez Rojas",
+      "nombreSalida": "Perez Rojas, Felipe",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-16",
+      "fideId": "3451682",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luciano Joel Curcio",
+      "nombreSalida": "Curcio, Luciano Joel",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-16",
+      "fideId": "20005717",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rita Hayelen Martinez Campos",
+      "nombreSalida": "Martinez Campos, Rita Hayelen",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3722406",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Guadalupe Manzur",
+      "nombreSalida": "Manzur, Guadalupe",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3026710",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Camila Dominguez Ortuno",
+      "nombreSalida": "Dominguez Ortuno, Camila",
+      "fed": "VEN",
+      "pais": "Venezuela",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "23930055",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Paula Rey",
+      "nombreSalida": "Rey, Paula",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3043614",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sarah Rajna D Oliveira Garcia",
+      "nombreSalida": "D Oliveira Garcia, Sarah Rajna",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "3724212",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Irina Lopez Fabrizio",
+      "nombreSalida": "Lopez Fabrizio, Irina",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "20082789",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucas Wajner",
+      "nombreSalida": "Wajner, Lucas",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-8",
+      "fideId": "3035816",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Emir Carvajal Olivera",
+      "nombreSalida": "Carvajal Olivera, Emir",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-8",
+      "fideId": "3490297",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Pacha Villalba",
+      "nombreSalida": "Villalba, Pacha",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-14",
+      "fideId": "3030954",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Miguel Tai Viana",
+      "nombreSalida": "Viana, Miguel Tai",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14",
+      "fideId": "44745907",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Francesca Panizza",
+      "nombreSalida": "Panizza, Francesca",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3039811",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Sarah De Oliveira Orsini",
+      "nombreSalida": "Orsini, Sarah De Oliveira",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "44714114",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Adela Irigoytia",
+      "nombreSalida": "Irigoytia, Adela",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3043630",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rebeca Victoria Callupe Matias",
+      "nombreSalida": "Callupe Matias, Rebeca Victoria",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "81422580",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Danna Flores Vallejos",
+      "nombreSalida": "Flores Vallejos, Danna",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "3368530",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Fernando Aucay Tenecota",
+      "nombreSalida": "Aucay Tenecota, Juan Fernando",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-8",
+      "fideId": "3671739",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristobal Farias Beseler",
+      "nombreSalida": "Farias Beseler, Cristobal",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-8",
+      "fideId": "3483371",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Dereck Adrian Guevara Rivera",
+      "nombreSalida": "Guevara Rivera, Dereck Adrian",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81462891",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Santhiago Gurrute Samboni",
+      "nombreSalida": "Gurrute Samboni, Santhiago",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-8",
+      "fideId": "144460082",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Aaron Yucra Alvarez",
+      "nombreSalida": "Yucra Alvarez, Aaron",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-8",
+      "fideId": "3368025",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Elvis Xi Yan Wong Sun",
+      "nombreSalida": "Wong Sun, Elvis Xi Yan",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-8",
+      "fideId": "3492117",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Iago Alkmin Dos Santos",
+      "nombreSalida": "Dos Santos, Iago Alkmin",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8",
+      "fideId": "44756593",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Bruno Gonzalez",
+      "nombreSalida": "Gonzalez, Bruno",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-8",
+      "fideId": "3043576",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Stjepan Antonio Vrsalovic Acuna",
+      "nombreSalida": "Vrsalovic, Acuna. Stjepan Antonio",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3472493",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jose Gregorio Ramirez Mejia",
+      "nombreSalida": "Ramirez Mejia, Jose Gregorio",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-10",
+      "fideId": "144437455",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Felix Wepfer Fanta",
+      "nombreSalida": "Wepfer Fanta, Felix",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20066902",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Abraham Levy D Oliveira Garcia",
+      "nombreSalida": "D Oliveira Garcia, Abraham Levy",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-10",
+      "fideId": "3722937",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fernando Jose Zarate Munoz",
+      "nombreSalida": "Zarate Munoz, Fernando Jose",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-10",
+      "fideId": "3491862",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Fabio Takahara",
+      "nombreSalida": "Takahara, Fabio",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14",
+      "fideId": "44726740",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Liam Fabian Velazquez Ruiz",
+      "nombreSalida": "Velazquez Ruiz, Liam Fabian",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-14",
+      "fideId": "3712737",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sofia Santana",
+      "nombreSalida": "Santana, Sofia",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-18 Femenino",
+      "fideId": "3010945",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Mariangel Zambrano Prado",
+      "nombreSalida": "Zambrano Prado, Mariangel",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3660958",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joyce A Chahuares Chahuaylla",
+      "nombreSalida": "Chahuaylla, Joyce A Chahuares",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "44758359",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sosha Zharik Mendoza Mieles",
+      "nombreSalida": "Mendoza Mieles, Sosha Zharik",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3660125",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Daianna Anthuane Cusi Sarasi",
+      "nombreSalida": "Cusi Sarasi, Daianna Anthuane",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "81418558",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ana Paula Gomez Gonzales",
+      "nombreSalida": "Gomez Gonzales, Ana Paula",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3889718",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Giovanna Almeida Magalhaes",
+      "nombreSalida": "Magalhaes, Giovanna Almeida",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "22783903",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cecilia Catherine Centurion Carbonera",
+      "nombreSalida": "Centurion Carbonera, Cecilia Catherine",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3716007",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristina Sharid Mendoza Mieles",
+      "nombreSalida": "Mendoza Mieles, Cristina Sharid",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3660117",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Diana Valeria Flores Choque",
+      "nombreSalida": "Flores Choque, Diana Valeria",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "81439504",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Martina Palomo",
+      "nombreSalida": "Palomo, Martina",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "20028954",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Keiko Kim Ling Gomez",
+      "nombreSalida": "Ling Gomez, Keiko Kim",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3657248",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Luisa Mariana Antallaca Michuy",
+      "nombreSalida": "Michuy, Luisa Mariana Antallaca",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "538096056",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Daniela Geraldine Yanapa Almanza",
+      "nombreSalida": "Yanapa Almanza, Daniela Geraldine",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "81460694",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Valerie Isabella Macias Mera",
+      "nombreSalida": "Macias Mera, Valerie Isabella",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3670333",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rafaela Sofia Ramos Da Silva",
+      "nombreSalida": "Da Silva, Rafaela Sofia Ramos",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "538011000",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luciana Ayllin Laulate Vasquez",
+      "nombreSalida": "Laulate Vasquez, Luciana Ayllin",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "81490003",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Emily A Antallaca Michuy",
+      "nombreSalida": "Michuy, Emily A Antallaca",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "580006086",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Fatima Huaman Sagasti",
+      "nombreSalida": "Huaman Sagasti, Fatima",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "81486871",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Francine Kenneth Dominguez Yllesca",
+      "nombreSalida": "Dominguez Yllesca, Francine Kenneth",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "81491689",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Chiara Rovella Alonso",
+      "nombreSalida": "Rovella Alonso, Chiara",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "20079273",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Rodrigo Gonzales Olazo",
+      "nombreSalida": "Gonzales Olazo, Rodrigo",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81457189",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maximo Casado",
+      "nombreSalida": "Casado, Maximo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-8",
+      "fideId": "20054394",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Bernardo Athayde Salgado",
+      "nombreSalida": "Salgado, Bernardo Athayde",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-8",
+      "fideId": "44782241",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mesut Adonis Chuctaya Ayala",
+      "nombreSalida": "Chuctaya Ayala, Mesut Adonis",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81435444",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Sergio Enrique Policarpo Polania",
+      "nombreSalida": "Policarpo Polania, Sergio Enrique",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-8",
+      "fideId": "81459904",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Nikola Meny",
+      "nombreSalida": "Meny, Nikola",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-8",
+      "fideId": "3043541",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sergio Forets",
+      "nombreSalida": "Forets, Sergio",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-12",
+      "fideId": "3036677",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Alberto Ramirez Pinto",
+      "nombreSalida": "Ramirez Pinto, Juan Alberto",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-18",
+      "fideId": "3325199",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lautaro Varela",
+      "nombreSalida": "Varela, Lautaro",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-18",
+      "fideId": "3031098",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Alonso Ortiz Menacho",
+      "nombreSalida": "Ortiz Menacho, Sebastian Alonso",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-18",
+      "fideId": "3859088",
+      "titulos": [
+        "FM"
+      ],
+      "fotos": 1
+    },
+    {
+      "nombre": "Facundo Javier Navarro Canete",
+      "nombreSalida": "Navarro Canete, Facundo Javier",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-18",
+      "fideId": "3712532",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Facundo Molina Salazar",
+      "nombreSalida": "Molina Salazar, Facundo",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "20005504",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Juan Esteban Cabiativa",
+      "nombreSalida": "Cabiativa, Juan Esteban",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-18",
+      "fideId": "4482174",
+      "titulos": [],
+      "fotos": 2
+    },
+    {
+      "nombre": "Alejandro Martin Cuenca Ojeda",
+      "nombreSalida": "Cuenca Ojeda, Alejandro Martin",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-16",
+      "fideId": "3715000",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cesar Oliveira Orsini",
+      "nombreSalida": "Orsini, Cesar Oliveira",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-16",
+      "fideId": "44714106",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Renato Manuel Fernandez Robles",
+      "nombreSalida": "Fernandez Robles, Renato Manuel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "81418353",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Keops Banda Chahuara",
+      "nombreSalida": "Banda Chahuara, Keops",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3854752",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ezequiel Acevedo Barreto",
+      "nombreSalida": "Acevedo Barreto, Ezequiel",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-16",
+      "fideId": "3717771",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Santiago Sonaridio",
+      "nombreSalida": "Sonaridio, Santiago",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-16",
+      "fideId": "20035292",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Cristian Andres Poma Bernal",
+      "nombreSalida": "Poma Bernal, Cristian Andres",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3888100",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Thiago Edu Infantas Arevalo",
+      "nombreSalida": "Infantas Arevalo, Thiago Edu",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "81459122",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Matheo Salvador Miranda Galindo",
+      "nombreSalida": "Miranda Galindo, Matheo Salvador",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-14",
+      "fideId": "81413009",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mariana Abigail Fernandez Rocha",
+      "nombreSalida": "Fernandez Rocha, Mariana Abigail",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3335798",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ignacio Alejandro Valdes Alvarez",
+      "nombreSalida": "Valdes Alvarez, Ignacio Alejandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-8",
+      "fideId": "3489183",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joela Rojas Rojas",
+      "nombreSalida": "Rojas Rojas, Joela",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "3465357",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Leon Alejandro Briones Villavicencio",
+      "nombreSalida": "Briones Villavicencio, Leon Alejandro",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3473112",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Daniel Saldivar Troncoso",
+      "nombreSalida": "Saldivar Troncoso, Juan Daniel",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12",
+      "fideId": "3464644",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Josefa Rojas Rojas",
+      "nombreSalida": "Rojas Rojas, Josefa",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-12 Femenino",
+      "fideId": "3465365",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Salome Ruiz Arends",
+      "nombreSalida": "Ruiz Arends, Salome",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-16 Femenino",
+      "fideId": "3644308",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Valentina Emma Valverde",
+      "nombreSalida": "Valverde, Valentina Emma",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14 Femenino",
+      "fideId": "20019033",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Angela Luciana Condori Palma",
+      "nombreSalida": "Condori Palma, Angela Luciana",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3364712",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tabita Maya Acapa Mamani",
+      "nombreSalida": "Acapa Mamani, Tabita Maya",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-10 Femenino",
+      "fideId": "3339050",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Anna Valentina Quintana Moran",
+      "nombreSalida": "Quintana Moran, Anna Valentina",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "3676226",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juana Porteiro",
+      "nombreSalida": "Porteiro, Juana",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-8 Femenino",
+      "fideId": "3031942",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sebastian Andres Jimenez Escobar",
+      "nombreSalida": "Jimenez Escobar, Sebastian Andres",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-8",
+      "fideId": "144455771",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Dominic Rodas",
+      "nombreSalida": "Rodas, Dominic",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-8",
+      "fideId": "20066511",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luis Adrian Castro Vasquez",
+      "nombreSalida": "Castro Vasquez, Luis Adrian",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-10",
+      "fideId": "81429665",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Edgar Elian Espinoza Molinas",
+      "nombreSalida": "Espinoza Molinas, Edgar Elian",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-10",
+      "fideId": "3718247",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Tomas Casquero",
+      "nombreSalida": "Casquero, Tomas",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20043813",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Ignacio Sonaridio",
+      "nombreSalida": "Sonaridio, Juan Ignacio",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20043880",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Thiago Arimoza Rojas",
+      "nombreSalida": "Arimoza Rojas, Thiago",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-10",
+      "fideId": "3358496",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Gabriel Lino Prieto",
+      "nombreSalida": "Lino Prieto, Gabriel",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10",
+      "fideId": "3650391",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Hesson Samuel Leguizamo Corzo",
+      "nombreSalida": "Leguizamo Corzo, Hesson Samuel",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-10",
+      "fideId": "144452306",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Eduardo Erick Argote Nunez",
+      "nombreSalida": "Argote Nunez, Eduardo Erick",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-10",
+      "fideId": "3348342",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Quimey Carvajal",
+      "nombreSalida": "Carvajal, Quimey",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20052499",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucas Panta",
+      "nombreSalida": "Panta, Lucas",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20062761",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Antonio Batuli De Andrade",
+      "nombreSalida": "De Andrade, Antonio Batuli",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10",
+      "fideId": "538022117",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Jacobo Cifuentes Lopez",
+      "nombreSalida": "Cifuentes Lopez, Jacobo",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-10",
+      "fideId": "144483570",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Juan Cassal",
+      "nombreSalida": "Cassal, Juan",
+      "fed": "URU",
+      "pais": "Uruguay",
+      "categoria": "Sub-10",
+      "fideId": "3041964",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Emmanuel Gonzalez Arenas",
+      "nombreSalida": "Gonzalez Arenas, Emmanuel",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-10",
+      "fideId": "144436408",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Angel Gabriel Prado Delgado",
+      "nombreSalida": "Prado Delgado, Angel Gabriel",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-10",
+      "fideId": "3671372",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Oliver Salomon Casali",
+      "nombreSalida": "Salomon Casali, Oliver",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-12",
+      "fideId": "3713709",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Javier Santiago Garcia Soliz",
+      "nombreSalida": "Garcia Soliz, Javier Santiago",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-12",
+      "fideId": "3367835",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Luis Stefan Brito Flores",
+      "nombreSalida": "Brito Flores, Luis Stefan",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-12",
+      "fideId": "3653030",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Vittorio Paniza Guillaume",
+      "nombreSalida": "Guillaume, Vittorio Paniza",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-12",
+      "fideId": "538028395",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Joshua Molina Vivas",
+      "nombreSalida": "Molina Vivas, Joshua",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-12",
+      "fideId": "144429649",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Josue Matias Rangel Aguirre",
+      "nombreSalida": "Rangel Aguirre, Josue Matias",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-12",
+      "fideId": "144459262",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Yoel Mellikovsky Camisar",
+      "nombreSalida": "Mellikovsky Camisar, Yoel",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-12",
+      "fideId": "20046804",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Ricardo C Chaves A De Arruda Alves",
+      "nombreSalida": "Alves, Ricardo C Chaves A De Arruda",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-14",
+      "fideId": "22785728",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maximiliano Paufa Chen Jara",
+      "nombreSalida": "Chen Jara, Maximiliano Paufa",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-14",
+      "fideId": "3721140",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Alejo Daniel Dure Hetter",
+      "nombreSalida": "Dure Hetter, Alejo Daniel",
+      "fed": "PAR",
+      "pais": "Paraguay",
+      "categoria": "Sub-14",
+      "fideId": "3718549",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Iker Matias Minchala Rivera",
+      "nombreSalida": "Minchala Rivera, Iker Matias",
+      "fed": "ECU",
+      "pais": "Ecuador",
+      "categoria": "Sub-14",
+      "fideId": "3646157",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Lucas Cazarim De Oliveira",
+      "nombreSalida": "Oliveira, Lucas Cazarim De",
+      "fed": "BRA",
+      "pais": "Brasil",
+      "categoria": "Sub-10",
+      "fideId": "44756860",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Dante Flocco",
+      "nombreSalida": "Flocco, Dante",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-10",
+      "fideId": "20065108",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Mauro Alejandro Fernandez Rocha",
+      "nombreSalida": "Fernandez Rocha, Mauro Alejandro",
+      "fed": "BOL",
+      "pais": "Bolivia",
+      "categoria": "Sub-12",
+      "fideId": "3335801",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Felipe Agut Britos",
+      "nombreSalida": "Agut Britos, Felipe",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14",
+      "fideId": "20044054",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Milton Gomez",
+      "nombreSalida": "Gomez, Milton",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-14",
+      "fideId": "20018959",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Johan Andres Blanco Mestra",
+      "nombreSalida": "Blanco Mestra, Johan Andres",
+      "fed": "COL",
+      "pais": "Colombia",
+      "categoria": "Sub-16",
+      "fideId": "144403992",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Francisco Magarinos",
+      "nombreSalida": "Magarinos, Francisco",
+      "fed": "ARG",
+      "pais": "Argentina",
+      "categoria": "Sub-18",
+      "fideId": "20006438",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Sergio Gabriel Reyes Zavaleta",
+      "nombreSalida": "Reyes Zavaleta, Sergio Gabriel",
+      "fed": "PER",
+      "pais": "Perú",
+      "categoria": "Sub-16",
+      "fideId": "3845494",
+      "titulos": [],
+      "fotos": 1
+    },
+    {
+      "nombre": "Maximo Alexis Cautivo Gatica",
+      "nombreSalida": "Cautivo Gatica, Maximo Alexis",
+      "fed": "CHI",
+      "pais": "Chile",
+      "categoria": "Sub-14",
+      "fideId": "3489485",
+      "titulos": [],
+      "fotos": 2
+    }
+  ]
+}
