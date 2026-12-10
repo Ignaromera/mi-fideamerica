@@ -57,7 +57,13 @@ const T = {
   fotoOpen:'Abrir la foto',
   close:'Cerrar', prev:'Foto anterior', next:'Foto siguiente',
   fotoLinkT:'Fotos en el Sudamericano',
-  fotoLinkP:'Hay {n} de este jugador en el Festival de la Juventud 2026.'
+  fotoLinkP:'Hay {n} de este jugador en el Festival de la Juventud 2026.',
+  tabF:'Fotos',
+  navFotos:'Fotos',
+  another:'« Buscar otro jugador',
+  fotosEmpty:'Este jugador todavía no tiene fotos cargadas del Sudamericano.',
+  fotosAll:'Ver todas las fotos del Sudamericano',
+  noList:'Todavía no aparece en la lista de ratings de noviembre de 2026. Igual podés ver sus fotos.'
  },
  en:{
   heroT:'Your chess in the <span>Americas</span>, in one place',
@@ -110,7 +116,13 @@ const T = {
   fotoOpen:'Open the photo',
   close:'Close', prev:'Previous photo', next:'Next photo',
   fotoLinkT:'Photos from the Youth Championship',
-  fotoLinkP:'This player has {n} from the 2026 Youth Festival.'
+  fotoLinkP:'This player has {n} from the 2026 Youth Festival.',
+  tabF:'Photos',
+  navFotos:'Photos',
+  another:'← Search another player',
+  fotosEmpty:'This player doesn’t have photos from the Youth Championship yet.',
+  fotosAll:'See all Youth Championship photos',
+  noList:'This player is not in the November 2026 rating list yet. You can still see their photos.'
  }
 };
 let lang = localStorage.getItem(LS_LANG) || "es";
@@ -168,11 +180,46 @@ function fotoCaption(f){
   if (col) bits.push(col);
   return bits.join(" · ");
 }
-function fotoBanner(fideId){
-  if (!GAL || !GAL.byFide) return "";
-  const j = GAL.byFide[String(fideId)];
-  if (!j) return "";
-  return `<a class="card linkcard" href="#/fotos/${esc(j.key)}"><b>${t("fotoLinkT")}</b><p class="small">${t("fotoLinkP", { n: fotoCountLabel(j.photos.length) })}</p></a>`;
+function fotosDe(id){
+  if (!GAL || !GAL.byFide) return null;
+  return GAL.byFide[String(id)] || null;
+}
+function galeriaHtml(j){
+  return `<div class="galeria">${j.photos.map((f, i) => `<button type="button" class="foto" data-i="${i}">
+      <img alt="${esc(t("fotoAlt", { name: j.name, n: String(f.round) }))}" referrerpolicy="no-referrer" decoding="async" loading="${i < 2 ? "eager" : "lazy"}" src="${esc(fotoUrl(f.driveId, 640))}">
+      <span class="foto-cap"><b>${esc(t("roundN", { n: String(f.round) }))}</b><span>${esc([f.table ? t("mesaN", { n: String(f.table) }) : "", colorLabel(f.color)].filter(Boolean).join(" · "))}</span></span>
+    </button>`).join("")}</div>`;
+}
+function wireGaleria(root, j){
+  root.querySelectorAll(".foto img").forEach(img => {
+    img.onerror = () => {
+      const miss = document.createElement("div");
+      miss.className = "foto-miss";
+      miss.textContent = t("fotoMiss");
+      img.replaceWith(miss);
+    };
+  });
+  root.querySelectorAll(".foto").forEach(b => b.onclick = () => openLuz(j, Number(b.dataset.i)));
+}
+function playerFromGaleria(j){
+  const cat = j.category || "";
+  const titles = j.titles || [];
+  return {
+    id: String(j.fideId), name: j.name || "", fed: j.fed || "",
+    sex: /femenino/i.test(cat) ? "F" : "",
+    tit: titles[0] || "", wtit: titles[1] || "", otit: "", foa: "",
+    std: 0, rpd: 0, blz: 0, byear: 0, flag: "",
+    galleryOnly: true, category: cat
+  };
+}
+async function resolvePlayer(id){
+  const fid = String(Number(id));
+  const p = await lookup(fid);
+  let j = null;
+  try { await loadGaleria(); j = fotosDe(fid); }
+  catch (e) { console.warn(e); }
+  if (p) { if (j && j.category) p.category = j.category; return p; }
+  return j ? playerFromGaleria(j) : null;
 }
 function closeLuz(){
   const el = document.getElementById("luz");
@@ -257,24 +304,32 @@ async function saveReg(reg){
 /* ---------- vistas ---------- */
 let P = null; // jugador actual
 let tab = "t";
+let navToken = 0;
 const go = h => { if (location.hash !== h) location.hash = h; else route(); };
 
 function playerCard(p, compact){
   const titles = [p.tit, p.wtit].filter(Boolean).filter((x,i,a) => a.indexOf(x) === i);
   const ot = p.otit ? p.otit.split(",").map(x => x.trim()).filter(Boolean) : [];
+  const fedBit = p.fed ? (FEDS[p.fed] ? esc(fedName(p.fed)) + " (" + esc(p.fed) + ")" : esc(p.fed)) : "";
+  const bits = ["FIDE ID " + esc(p.id)];
+  if (fedBit) bits.push(fedBit);
+  if (p.byear) bits.push(t("born") + " " + p.byear);
+  if (p.sex === "F" || p.sex === "M") bits.push(p.sex === "F" ? t("F") : t("M"));
+  const ratings = `<div class="ratings">
+     <div class="rt"><b>${p.std || t("unrated")}</b><span>${t("std")}</span></div>
+     <div class="rt"><b>${p.rpd || t("unrated")}</b><span>${t("rpd")}</span></div>
+     <div class="rt"><b>${p.blz || t("unrated")}</b><span>${t("blz")}</span></div></div>`;
   return `<div class="card">
    <div class="profile"><div class="avatar">${esc(initials(p.name))}</div>
     <div><p class="pname">${esc(niceName(p.name))}</p>
-    <p class="pmeta">FIDE ID ${esc(p.id)} · ${FEDS[p.fed] ? esc(fedName(p.fed)) + " (" + esc(p.fed) + ")" : esc(p.fed)}${p.byear ? " · " + t("born") + " " + p.byear : ""} · ${p.sex === "F" ? t("F") : t("M")}</p></div></div>
+    <p class="pmeta">${bits.join(" · ")}</p></div></div>
    <div class="chips">${titles.map(x => `<span class="chip">${esc(x)}</span>`).join("")}
     ${ot.map(x => `<span class="chip b" title="${esc(L(OT[x]) || x)}">${esc(L(OT[x]) || x)}</span>`).join("")}
+    ${p.category ? `<span class="chip b">${esc(p.category)}</span>` : ""}
     ${p.foa ? `<span class="chip b">${t("arena")} ${esc(p.foa)}</span>` : ""}
     ${/i/.test(p.flag) ? `<span class="chip ex">${t("inactive")}</span>` : ""}
-    ${!isAm(p) ? `<span class="chip ex">${lang === "es" ? "Fuera de FIDE América" : "Outside FIDE América"}</span>` : `<span class="chip ok">${esc(L(REGIONS[FEDS[p.fed][2]]))}</span>`}</div>
-   ${compact ? "" : `<div class="ratings">
-     <div class="rt"><b>${p.std || t("unrated")}</b><span>${t("std")}</span></div>
-     <div class="rt"><b>${p.rpd || t("unrated")}</b><span>${t("rpd")}</span></div>
-     <div class="rt"><b>${p.blz || t("unrated")}</b><span>${t("blz")}</span></div></div>`}
+    ${p.fed && isAm(p) ? `<span class="chip ok">${esc(L(REGIONS[FEDS[p.fed][2]]))}</span>` : (p.fed ? `<span class="chip ex">${lang === "es" ? "Fuera de FIDE América" : "Outside FIDE América"}</span>` : "")}</div>
+   ${p.galleryOnly ? `<p class="small" style="margin:10px 0 0">${t("noList")}</p>` : (compact ? "" : ratings)}
   </div>`;
 }
 
@@ -284,7 +339,7 @@ function viewHome(msg){
    <form id="f" class="search" autocomplete="off"><input id="fid" inputmode="numeric" pattern="[0-9]*" placeholder="${t("idPh")}" value="${esc(last||"")}" aria-label="FIDE ID">
    <button class="btn btn-g" id="sb">${t("search")}</button></form>
    <div id="msg" class="err">${msg ? esc(msg) : ""}</div>
-   <div class="hint">${t("tryWith")} <a data-id="20000197">20000197</a> · <a data-id="3400182">3400182</a> · <a data-id="1503014">1503014</a></div>
+   <div class="hint">${t("tryWith")} <a data-id="169250" title="Micaela Agustina Montiel Marin">169250</a> · <a data-id="3475255" title="Franco Alessandro Escobar Castro">3475255</a> · <a data-id="20000197" title="Faustino Oro">20000197</a></div>
    <a class="btn btn-o hero-fotos" href="#/fotos">${t("fotosCta")}</a></section>
    <div class="feats"><div class="feat"><b>${t("f1t")}</b><p>${t("f1p")}</p></div><div class="feat"><b>${t("f2t")}</b><p>${t("f2p")}</p></div><div class="feat"><b>${t("f3t")}</b><p>${t("f3p")}</p></div></div>`;
   const f = document.getElementById("f"), inp = document.getElementById("fid");
@@ -296,45 +351,9 @@ async function search(v){
   const m = document.getElementById("msg"), b = document.getElementById("sb");
   if (!/^\d{3,10}$/.test(v)) { m.textContent = t("badId"); return; }
   b.disabled = true; b.innerHTML = `<span class="spinner"></span> ${t("searching")}`; m.textContent = "";
-  try { const p = await lookup(v); if (!p) { m.textContent = t("notFound"); return; } P = p; go("#/p/" + p.id); }
+  try { const p = await resolvePlayer(v); if (!p) { m.textContent = t("notFound"); return; } P = p; go("#/d/" + p.id); }
   catch(e) { m.textContent = t("netErr"); }
   finally { b.disabled = false; b.textContent = t("search"); }
-}
-
-function viewProfile(p){
-  const reg = getReg(p.id);
-  if (reg) { $app.innerHTML = `<button class="btn btn-l" data-back>${t("back")}</button>${playerCard(p)}
-    ${fotoBanner(p.id)}
-    <div class="card"><h2>${t("welcome")}, ${esc(reg.name.split(" ")[0])}</h2><p class="small">${t("registered")}: ${esc(reg.email)}</p>
-    <button class="btn btn-p" id="cont" style="width:100%;margin-top:8px">${t("continueBtn")}</button></div>`;
-    document.getElementById("cont").onclick = () => go("#/d/" + p.id); bindBack(); return; }
-  const countries = Object.keys(FEDS).map(k => [k, fedName(k)]).sort((a,b) => a[1].localeCompare(b[1], lang));
-  const def = FEDS[p.fed] ? p.fed : "OTRO";
-  $app.innerHTML = `<button class="btn btn-l" data-back>${t("back")}</button>
-   <p class="small" style="margin:6px 0 0;font-weight:700;color:var(--azul)">${t("isThisYou")}</p>${playerCard(p)}
-   ${fotoBanner(p.id)}
-   <form class="card" id="rf" novalidate><h2>${t("regT")}</h2><p class="small">${t("regP")}</p>
-    <label for="rn">${t("name")}</label><input id="rn" autocomplete="name" value="${esc(niceName(p.name))}">
-    <label for="re">${t("email")}</label><input id="re" type="email" autocomplete="email" inputmode="email" placeholder="nombre@ejemplo.com">
-    <div class="row"><div><label for="rc">${t("country")}</label><select id="rc">${countries.map(([k,n]) => `<option value="${k}" ${k===def?"selected":""}>${esc(n)}</option>`).join("")}
-      <option value="OTRO" ${def==="OTRO"?"selected":""}>${lang==="es"?"Otro país":"Other country"}</option></select></div>
-     <div><label for="rw">${t("wa")}</label><input id="rw" type="tel" autocomplete="tel" inputmode="tel" placeholder="${t("waPh")}"></div></div>
-    <label class="check"><input type="checkbox" id="rk"> <span>${t("consent")}</span></label>
-    <div id="rerr" class="err"></div>
-    <button class="btn btn-p" style="width:100%;margin-top:14px">${t("regBtn")}</button>
-    <button type="button" class="btn btn-l" data-back style="width:100%">${t("notMe")}</button></form>`;
-  bindBack();
-  document.getElementById("rf").onsubmit = async e => {
-    e.preventDefault();
-    const v = id => document.getElementById(id).value.trim(), er = document.getElementById("rerr");
-    if (v("rn").length < 3) return er.textContent = t("badName");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("re"))) return er.textContent = t("badEmail");
-    if (!document.getElementById("rk").checked) return er.textContent = t("consentReq");
-    const reg = { fideId: p.id, name: v("rn"), email: v("re"), country: v("rc"), whatsapp: v("rw"), consent: true, lang,
-      fideName: p.name, fed: p.fed, sex: p.sex, birthYear: p.byear, std: p.std, rapid: p.rpd, blitz: p.blz,
-      titles: [p.tit, p.wtit, p.otit].filter(Boolean).join(","), createdAt: new Date().toISOString(), source: "beta" };
-    await saveReg(reg); go("#/d/" + p.id);
-  };
 }
 
 function evCard(ev, p){
@@ -351,16 +370,33 @@ function evCard(ev, p){
    <div class="more">${t("moreInfo")}</div></button>`;
 }
 
-function viewDash(p){
-  const reg = getReg(p.id);
-  if (!reg) return go("#/p/" + p.id);
+function viewFotosTab(p, fotosOk){
+  if (!fotosOk) return `<div class="empty fotos-empty"><p>${t("fotosErr")}</p></div>`;
+  const j = fotosDe(p.id);
+  if (!j || !j.photos.length) {
+    return `<div class="empty fotos-empty"><p>${t("fotosEmpty")}</p><a class="btn btn-o" href="#/fotos">${t("fotosAll")}</a></div>`;
+  }
+  const where = GAL.event ? esc(GAL.event.place) + " · " : "";
+  return `<div class="card"><h2>${esc(GAL.event.title)}</h2><p class="small">${where}${esc(fotoCountLabel(j.photos.length))}</p>
+    ${galeriaHtml(j)}
+    <p class="fotos-more"><a href="#/fotos">${t("fotosAll")}</a></p></div>`;
+}
+async function viewDash(p, token){
+  let fotosOk = true;
+  try { await loadGaleria(); }
+  catch (e) { console.warn(e); fotosOk = false; }
+  if (token !== navToken) return;
+  document.title = niceName(p.name) + " · Mi FIDE América";
   const ups = upcoming();
   const T_ = ups.filter(e => e.type === "tournament"), S_ = ups.filter(e => e.type !== "tournament");
   const ok = T_.filter(e => eligibility(e, p).ok), no = T_.filter(e => !eligibility(e, p).ok);
+  const j = fotosOk ? fotosDe(p.id) : null;
+  const nFotos = j && j.photos ? j.photos.length : 0;
   const tabs = `<nav class="tabs" role="tablist">
-   <button class="tab ${tab==="t"?"on":""}" data-tab="t">${t("tabT")}<span class="n">${ok.length}</span></button>
-   <button class="tab ${tab==="s"?"on":""}" data-tab="s">${t("tabS")}<span class="n">${S_.length}</span></button>
-   <button class="tab ${tab==="h"?"on":""}" data-tab="h">${t("tabH")}</button></nav>`;
+   <button type="button" class="tab ${tab==="t"?"on":""}" data-tab="t" role="tab" aria-selected="${tab==="t"}">${t("tabT")}<span class="n">${ok.length}</span></button>
+   <button type="button" class="tab ${tab==="s"?"on":""}" data-tab="s" role="tab" aria-selected="${tab==="s"}">${t("tabS")}<span class="n">${S_.length}</span></button>
+   <button type="button" class="tab ${tab==="h"?"on":""}" data-tab="h" role="tab" aria-selected="${tab==="h"}">${t("tabH")}</button>
+   <button type="button" class="tab ${tab==="f"?"on":""}" data-tab="f" role="tab" aria-selected="${tab==="f"}">${t("tabF")}${nFotos ? `<span class="n">${nFotos}</span>` : ""}</button></nav>`;
   let body = "";
   if (tab === "t") {
     body = !isAm(p) ? `<div class="empty">${t("noAmT")}</div>` : (ok.length ? ok.map(e => evCard(e, p)).join("") : `<div class="empty">${t("noT")}</div>`);
@@ -368,12 +404,14 @@ function viewDash(p){
       ${no.map(e => `<p class="small" style="margin:10px 0 0"><b style="color:var(--oscuro)">${esc(L(e.title))}</b><br>${esc(eligibility(e, p).reason)}</p>`).join("")}</details>`;
   } else if (tab === "s") {
     body = `<p class="small" style="margin:12px 2px 0">${t("semAll")}</p>` + S_.map(e => evCard(e, p)).join("");
-  } else body = viewHist(p);
-  $app.innerHTML = `<div class="topbar"><p class="small" style="margin:0">${t("welcome")}, <b>${esc(reg.name.split(" ")[0])}</b></p><button class="btn btn-l" id="out">${t("logout")}</button></div>
-    ${playerCard(p, true)}${fotoBanner(p.id)}${tabs}<section>${body}</section>`;
-  $app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; viewDash(p); });
+  } else if (tab === "f") body = viewFotosTab(p, fotosOk);
+  else body = viewHist(p);
+  $app.innerHTML = `<div class="topbar"><button type="button" class="btn btn-l" id="another">${t("another")}</button></div>
+    ${playerCard(p)}${tabs}<section>${body}</section>`;
+  $app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; viewDash(p, token); });
   $app.querySelectorAll("[data-ev]").forEach(b => b.onclick = () => go("#/e/" + p.id + "/" + b.dataset.ev));
-  document.getElementById("out").onclick = () => { P = null; localStorage.removeItem(LS_LAST); go("#/"); };
+  document.getElementById("another").onclick = () => go("#/");
+  if (tab === "f" && j && j.photos && j.photos.length) wireGaleria($app, j);
 }
 
 function viewHist(p){
@@ -587,23 +625,12 @@ async function viewFotoJugador(key){
    <div class="card"><div class="profile">${av}<div><p class="pname">${esc(j.name)}</p><p class="pmeta">${esc(meta)}</p>${idLine}</div></div>
     <div id="fideBits">${titleChips ? `<div class="chips">${titleChips}</div>` : ""}</div></div>
    <div class="card"><h2>${esc(GAL.event.title)}</h2><p class="small">${esc(GAL.event.place)} · ${esc(fotoCountLabel(j.photos.length))}</p>
-    <div class="galeria">${j.photos.map((f, i) => `<button type="button" class="foto" data-i="${i}">
-      <img alt="${esc(t("fotoAlt", { name: j.name, n: String(f.round) }))}" referrerpolicy="no-referrer" decoding="async" loading="${i < 2 ? "eager" : "lazy"}" src="${esc(fotoUrl(f.driveId, 640))}">
-      <span class="foto-cap"><b>${esc(t("roundN", { n: String(f.round) }))}</b><span>${esc([f.table ? t("mesaN", { n: String(f.table) }) : "", colorLabel(f.color)].filter(Boolean).join(" · "))}</span></span>
-    </button>`).join("")}</div></div>`;
+    ${galeriaHtml(j)}</div>`;
   const back = document.getElementById("fotoBack");
   back.onclick = () => history.length > 1 ? history.back() : go("#/fotos");
   const avatar = $app.querySelector(".foto-av");
   if (avatar) avatar.onerror = () => { avatar.replaceWith(Object.assign(document.createElement("div"), { className: "avatar", textContent: initials(j.name) })); };
-  $app.querySelectorAll(".foto img").forEach(img => {
-    img.onerror = () => {
-      const miss = document.createElement("div");
-      miss.className = "foto-miss";
-      miss.textContent = t("fotoMiss");
-      img.replaceWith(miss);
-    };
-  });
-  $app.querySelectorAll(".foto").forEach(b => b.onclick = () => openLuz(j, Number(b.dataset.i)));
+  wireGaleria($app, j);
   if (j.fideId) {
     const wanted = j.key;
     lookup(j.fideId).then(p => {
@@ -615,34 +642,47 @@ async function viewFotoJugador(key){
   }
 }
 
+function syncNav(){
+  const a = document.getElementById("fotosNav");
+  if (!a) return;
+  const on = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean)[0] === "fotos";
+  a.classList.toggle("on", on);
+  if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+}
 async function route(){
+  const token = ++navToken;
   closeLuz();
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   window.scrollTo(0, 0);
   document.title = "Mi FIDE América · Beta";
+  syncNav();
   try {
     if (parts[0] === "fotos") {
       try { await loadGaleria(); }
       catch (e) {
+        if (token !== navToken) return;
         $app.innerHTML = `<button class="btn btn-l" id="fotoHome">${t("back")}</button><div class="empty">${t("fotosErr")}</div>`;
         document.getElementById("fotoHome").onclick = () => go("#/");
         return;
       }
+      if (token !== navToken) return;
       if (parts[1]) return await viewFotoJugador(parts[1]);
       return viewFotos();
     }
     if (parts[0] === "registros") return viewRegs();
     if (["p","d","e"].includes(parts[0]) && parts[1]) {
-      if (!P || P.id !== parts[1]) P = await lookup(parts[1]);
+      const fid = String(Number(parts[1]));
+      if (!P || P.id !== fid) { tab = "t"; P = await resolvePlayer(parts[1]); }
+      if (token !== navToken) return;
       if (!P) return viewHome(t("notFound"));
-      if (parts[0] === "p") return viewProfile(P);
-      if (parts[0] === "d") return viewDash(P);
+      localStorage.setItem(LS_LAST, P.id);
+      if (parts[0] === "p") return go("#/d/" + P.id);
+      if (parts[0] === "d") return await viewDash(P, token);
       const ev = EVENTS.find(e => e.id === parts[2]);
-      if (!getReg(P.id)) return go("#/p/" + P.id);
       return ev ? viewDetail(P, ev) : go("#/d/" + P.id);
     }
     viewHome();
-  } catch(e) { console.error(e); viewHome(t("netErr")); }
+  } catch(e) { console.error(e); if (token === navToken) viewHome(t("netErr")); }
 }
 
 function applyStatic(){
