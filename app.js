@@ -38,7 +38,26 @@ const T = {
   histT:'Mi participación en eventos de FIDE América', histP:'Muy pronto vas a ver acá tu historial: eventos jugados, puntos, puestos y medallas. Estos son datos de ejemplo.',
   hEv:'Evento', hCat:'Categoría', hPts:'Puntos', hPos:'Puesto', hPlayed:'Eventos', hMed:'Medallas', hBest:'Mejor puesto',
   footer:'Mi FIDE América · versión beta para mostrar la idea', footer2:'Datos de jugadores: lista oficial de FIDE ({rl}). Eventos: calendario de fideamerica.net.',
-  regsT:'Registros guardados en este navegador', regsNone:'Todavía no hay registros en este navegador.', csv:'Descargar CSV', sent:'Enviado a la planilla', local:'Solo local'
+  regsT:'Registros guardados en este navegador', regsNone:'Todavía no hay registros en este navegador.', csv:'Descargar CSV', sent:'Enviado a la planilla', local:'Solo local',
+  fotosCta:'Fotos del Sudamericano',
+  fotosT:'Fotos del Sudamericano',
+  fotosP:'Cada jugador tiene sus fotos del {evento}, en {lugar}. Buscá por nombre o por FIDE ID.',
+  fotosStats:'{j} jugadores · {f} fotos',
+  fotosCount:'{n} jugadores', fotosCount1:'1 jugador',
+  fotosSearch:'Nombre o FIDE ID',
+  fotosPais:'País', fotosCat:'Categoría', fotosAllP:'Todos los países', fotosAllC:'Todas las categorías',
+  fotosClear:'Limpiar búsqueda',
+  fotosNone:'No encontramos jugadores con esos datos. Probá con otro nombre o cambiá el país y la categoría.',
+  fotosErr:'No pudimos cargar las fotos. Probá de nuevo en un rato.',
+  fotosMissPlayer:'No encontramos a ese jugador entre las fotos.',
+  foto1:'1 foto', fotoN:'{n} fotos',
+  roundN:'Ronda {n}', mesaN:'Mesa {n}', white:'Blancas', black:'Negras',
+  fotoMiss:'Esta foto no se puede ver ahora.',
+  fotoAlt:'Foto de {name}, ronda {n}',
+  fotoOpen:'Abrir la foto',
+  close:'Cerrar', prev:'Foto anterior', next:'Foto siguiente',
+  fotoLinkT:'Fotos en el Sudamericano',
+  fotoLinkP:'Hay {n} de este jugador en el Festival de la Juventud 2026.'
  },
  en:{
   heroT:'Your chess in the <span>Americas</span>, in one place',
@@ -72,7 +91,26 @@ const T = {
   histT:'My participation in FIDE América events', histP:'Soon you will see your history here: events played, points, places and medals. This is sample data.',
   hEv:'Event', hCat:'Category', hPts:'Points', hPos:'Place', hPlayed:'Events', hMed:'Medals', hBest:'Best place',
   footer:'Mi FIDE América · beta version to show the idea', footer2:'Player data: official FIDE list ({rl}). Events: fideamerica.net calendar.',
-  regsT:'Sign-ups saved in this browser', regsNone:'No sign-ups in this browser yet.', csv:'Download CSV', sent:'Sent to sheet', local:'Local only'
+  regsT:'Sign-ups saved in this browser', regsNone:'No sign-ups in this browser yet.', csv:'Download CSV', sent:'Sent to sheet', local:'Local only',
+  fotosCta:'Youth Championship photos',
+  fotosT:'Youth Championship photos',
+  fotosP:'Each player’s photos from the {evento}, in {lugar}. Search by name or FIDE ID.',
+  fotosStats:'{j} players · {f} photos',
+  fotosCount:'{n} players', fotosCount1:'1 player',
+  fotosSearch:'Name or FIDE ID',
+  fotosPais:'Country', fotosCat:'Category', fotosAllP:'All countries', fotosAllC:'All categories',
+  fotosClear:'Clear search',
+  fotosNone:'No players match. Try another name, or change the country and category.',
+  fotosErr:'The photos could not be loaded. Please try again in a moment.',
+  fotosMissPlayer:'We could not find that player among the photos.',
+  foto1:'1 photo', fotoN:'{n} photos',
+  roundN:'Round {n}', mesaN:'Table {n}', white:'White', black:'Black',
+  fotoMiss:'This photo can’t be shown right now.',
+  fotoAlt:'Photo of {name}, round {n}',
+  fotoOpen:'Open the photo',
+  close:'Close', prev:'Previous photo', next:'Next photo',
+  fotoLinkT:'Photos from the Youth Championship',
+  fotoLinkP:'This player has {n} from the 2026 Youth Festival.'
  }
 };
 let lang = localStorage.getItem(LS_LANG) || "es";
@@ -101,6 +139,47 @@ async function loadEvents(){
     try { const r = await fetch(C.EVENTS_CSV_URL); if (r.ok) { EVENTS = csvToEvents(await r.text()); return; } } catch(e) { console.warn("CSV", e); }
   }
   const r = await fetch(C.EVENTS_JSON_URL); EVENTS = (await r.json()).events;
+}
+let GAL = null;
+async function loadGaleria(){
+  if (GAL) return GAL;
+  const r = await fetch("data/fotos/galeria.json");
+  if (!r.ok) throw new Error("fotos");
+  const data = await r.json();
+  data.byKey = Object.create(null);
+  data.byFide = Object.create(null);
+  for (const j of data.players) {
+    data.byKey[j.key] = j;
+    if (j.fideId) data.byFide[String(j.fideId)] = j;
+  }
+  GAL = data;
+  return GAL;
+}
+const fotoState = { q: "", pais: "", cat: "" };
+const CAT_ORDER = ["Sub-8","Sub-8 Femenino","Sub-10","Sub-10 Femenino","Sub-12","Sub-12 Femenino","Sub-14","Sub-14 Femenino","Sub-16","Sub-16 Femenino","Sub-18","Sub-18 Femenino"];
+function fold(s){ return String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+function fotoUrl(id, w){ return "https://lh3.googleusercontent.com/d/" + encodeURIComponent(id) + "=w" + w; }
+function fotoCountLabel(n){ return n === 1 ? t("foto1") : t("fotoN", { n: String(n) }); }
+function colorLabel(c){ return c === "blancas" ? t("white") : c === "negras" ? t("black") : ""; }
+function fotoCaption(f){
+  const bits = [t("roundN", { n: String(f.round) })];
+  if (f.table) bits.push(t("mesaN", { n: String(f.table) }));
+  const col = colorLabel(f.color);
+  if (col) bits.push(col);
+  return bits.join(" · ");
+}
+function fotoBanner(fideId){
+  if (!GAL || !GAL.byFide) return "";
+  const j = GAL.byFide[String(fideId)];
+  if (!j) return "";
+  return `<a class="card linkcard" href="#/fotos/${esc(j.key)}"><b>${t("fotoLinkT")}</b><p class="small">${t("fotoLinkP", { n: fotoCountLabel(j.photos.length) })}</p></a>`;
+}
+function closeLuz(){
+  const el = document.getElementById("luz");
+  if (!el) return;
+  if (el._onKey) document.removeEventListener("keydown", el._onKey);
+  el.remove();
+  document.body.style.overflow = "";
 }
 function parseCSV(txt){
   const rows = []; let row = [], f = "", q = false;
@@ -205,7 +284,8 @@ function viewHome(msg){
    <form id="f" class="search" autocomplete="off"><input id="fid" inputmode="numeric" pattern="[0-9]*" placeholder="${t("idPh")}" value="${esc(last||"")}" aria-label="FIDE ID">
    <button class="btn btn-g" id="sb">${t("search")}</button></form>
    <div id="msg" class="err">${msg ? esc(msg) : ""}</div>
-   <div class="hint">${t("tryWith")} <a data-id="20000197">20000197</a> · <a data-id="3400182">3400182</a> · <a data-id="1503014">1503014</a></div></section>
+   <div class="hint">${t("tryWith")} <a data-id="20000197">20000197</a> · <a data-id="3400182">3400182</a> · <a data-id="1503014">1503014</a></div>
+   <a class="btn btn-o hero-fotos" href="#/fotos">${t("fotosCta")}</a></section>
    <div class="feats"><div class="feat"><b>${t("f1t")}</b><p>${t("f1p")}</p></div><div class="feat"><b>${t("f2t")}</b><p>${t("f2p")}</p></div><div class="feat"><b>${t("f3t")}</b><p>${t("f3p")}</p></div></div>`;
   const f = document.getElementById("f"), inp = document.getElementById("fid");
   f.onsubmit = e => { e.preventDefault(); search(inp.value); };
@@ -224,6 +304,7 @@ async function search(v){
 function viewProfile(p){
   const reg = getReg(p.id);
   if (reg) { $app.innerHTML = `<button class="btn btn-l" data-back>${t("back")}</button>${playerCard(p)}
+    ${fotoBanner(p.id)}
     <div class="card"><h2>${t("welcome")}, ${esc(reg.name.split(" ")[0])}</h2><p class="small">${t("registered")}: ${esc(reg.email)}</p>
     <button class="btn btn-p" id="cont" style="width:100%;margin-top:8px">${t("continueBtn")}</button></div>`;
     document.getElementById("cont").onclick = () => go("#/d/" + p.id); bindBack(); return; }
@@ -231,6 +312,7 @@ function viewProfile(p){
   const def = FEDS[p.fed] ? p.fed : "OTRO";
   $app.innerHTML = `<button class="btn btn-l" data-back>${t("back")}</button>
    <p class="small" style="margin:6px 0 0;font-weight:700;color:var(--azul)">${t("isThisYou")}</p>${playerCard(p)}
+   ${fotoBanner(p.id)}
    <form class="card" id="rf" novalidate><h2>${t("regT")}</h2><p class="small">${t("regP")}</p>
     <label for="rn">${t("name")}</label><input id="rn" autocomplete="name" value="${esc(niceName(p.name))}">
     <label for="re">${t("email")}</label><input id="re" type="email" autocomplete="email" inputmode="email" placeholder="nombre@ejemplo.com">
@@ -288,7 +370,7 @@ function viewDash(p){
     body = `<p class="small" style="margin:12px 2px 0">${t("semAll")}</p>` + S_.map(e => evCard(e, p)).join("");
   } else body = viewHist(p);
   $app.innerHTML = `<div class="topbar"><p class="small" style="margin:0">${t("welcome")}, <b>${esc(reg.name.split(" ")[0])}</b></p><button class="btn btn-l" id="out">${t("logout")}</button></div>
-    ${playerCard(p, true)}${tabs}<section>${body}</section>`;
+    ${playerCard(p, true)}${fotoBanner(p.id)}${tabs}<section>${body}</section>`;
   $app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; viewDash(p); });
   $app.querySelectorAll("[data-ev]").forEach(b => b.onclick = () => go("#/e/" + p.id + "/" + b.dataset.ev));
   document.getElementById("out").onclick = () => { P = null; localStorage.removeItem(LS_LAST); go("#/"); };
@@ -351,10 +433,204 @@ function viewRegs(){
 
 function bindBack(){ $app.querySelectorAll("[data-back]").forEach(b => b.onclick = () => history.length > 1 ? history.back() : go("#/")); }
 
+function fotoMatches(j){
+  if (fotoState.pais && j.fed !== fotoState.pais) return false;
+  if (fotoState.cat && j.category !== fotoState.cat) return false;
+  const q = fotoState.q.trim();
+  if (!q) return true;
+  const n = fold(q);
+  if (fold(j.name).includes(n)) return true;
+  if (fold(j.category).includes(n)) return true;
+  if (fold(fedName(j.fed)).includes(n)) return true;
+  if (j.fideId && String(j.fideId).includes(q.replace(/\s/g, ""))) return true;
+  return false;
+}
+function renderFotoList(){
+  const list = document.getElementById("fotoList");
+  const clear = document.getElementById("fotoClear");
+  if (!list) return;
+  const q = fotoState.q.trim();
+  const items = GAL.players.filter(fotoMatches);
+  if (q) items.sort((a, b) => a.name.localeCompare(b.name, "es", { sensitivity: "base" }));
+  const count = document.getElementById("fotoCount");
+  if (count) count.textContent = items.length === 1 ? t("fotosCount1") : t("fotosCount", { n: String(items.length) });
+  if (clear) clear.hidden = !(q || fotoState.pais || fotoState.cat);
+  if (!items.length) { list.innerHTML = `<div class="empty">${t("fotosNone")}</div>`; return; }
+  const group = !q && !fotoState.pais;
+  let last = "", html = "";
+  for (const j of items) {
+    if (group && j.fed !== last) {
+      last = j.fed;
+      html += `<h3 class="pais-h">${esc(fedName(j.fed))}</h3>`;
+    }
+    const where = group ? "" : esc(fedName(j.fed)) + " · ";
+    const titulo = (j.titles || []).length ? " · " + esc(j.titles.join(" · ")) : "";
+    html += `<a class="pitem" href="#/fotos/${esc(j.key)}"><b>${esc(j.name)}</b><span>${where}${esc(j.category)}${titulo} · ${esc(fotoCountLabel(j.photos.length))} · FIDE ID ${esc(j.fideId)}</span></a>`;
+  }
+  list.innerHTML = html;
+}
+function viewFotos(){
+  document.title = t("fotosT") + " · Mi FIDE América";
+  const paises = [...new Set(GAL.players.map(p => p.fed))].sort((a, b) => fedName(a).localeCompare(fedName(b), "es"));
+  const cats = CAT_ORDER.filter(c => GAL.players.some(p => p.category === c));
+  const nFotos = GAL.players.reduce((s, p) => s + p.photos.length, 0);
+  $app.innerHTML = `<button class="btn btn-l" id="fotoHome">${t("back")}</button>
+   <section class="det-h"><hr class="rule"><h1>${t("fotosT")}</h1>
+    <p>${t("fotosP", { evento: GAL.event.title, lugar: GAL.event.place })}</p>
+    <p class="ev-date">${t("fotosStats", { j: String(GAL.players.length), f: String(nFotos) })}</p></section>
+   <div class="filters">
+    <label>${t("fotosSearch")}<input id="fq" type="search" enterkeyhint="search" autocomplete="off" placeholder="${t("fotosSearch")}" value="${esc(fotoState.q)}"></label>
+    <label>${t("fotosPais")}<select id="fp"><option value="">${t("fotosAllP")}</option>${paises.map(f => `<option value="${esc(f)}" ${fotoState.pais===f?"selected":""}>${esc(fedName(f))}</option>`).join("")}</select></label>
+    <label>${t("fotosCat")}<select id="fk"><option value="">${t("fotosAllC")}</option>${cats.map(c => `<option value="${esc(c)}" ${fotoState.cat===c?"selected":""}>${esc(c)}</option>`).join("")}</select></label>
+   </div>
+   <div class="foto-tools"><p class="small" id="fotoCount"></p><button type="button" class="btn btn-l" id="fotoClear" hidden>${t("fotosClear")}</button></div>
+   <div id="fotoList"></div>`;
+  document.getElementById("fotoHome").onclick = () => go("#/");
+  document.getElementById("fq").oninput = e => { fotoState.q = e.target.value; renderFotoList(); };
+  document.getElementById("fp").onchange = e => { fotoState.pais = e.target.value; renderFotoList(); };
+  document.getElementById("fk").onchange = e => { fotoState.cat = e.target.value; renderFotoList(); };
+  document.getElementById("fotoClear").onclick = () => {
+    fotoState.q = ""; fotoState.pais = ""; fotoState.cat = "";
+    document.getElementById("fq").value = "";
+    document.getElementById("fp").value = "";
+    document.getElementById("fk").value = "";
+    renderFotoList();
+    document.getElementById("fq").focus();
+  };
+  document.getElementById("fotoList").onclick = e => {
+    if (e.target.closest("a.pitem")) fotoState.scroll = window.scrollY;
+  };
+  renderFotoList();
+  if (fotoState.scroll) {
+    const y = fotoState.scroll;
+    fotoState.scroll = 0;
+    requestAnimationFrame(() => window.scrollTo(0, y));
+  }
+}
+function fideBits(p){
+  if (!p) return "";
+  const titles = [p.tit, p.wtit].filter(Boolean).filter((x, i, a) => a.indexOf(x) === i);
+  const ot = p.otit ? p.otit.split(",").map(x => x.trim()).filter(Boolean) : [];
+  const chips = titles.map(x => `<span class="chip">${esc(x)}</span>`).concat(ot.map(x => `<span class="chip b">${esc(L(OT[x]) || x)}</span>`));
+  if (p.byear) chips.push(`<span class="chip b">${t("born")} ${p.byear}</span>`);
+  return `${chips.length ? `<div class="chips">${chips.join("")}</div>` : ""}<div class="ratings">
+    <div class="rt"><b>${p.std || t("unrated")}</b><span>${t("std")}</span></div>
+    <div class="rt"><b>${p.rpd || t("unrated")}</b><span>${t("rpd")}</span></div>
+    <div class="rt"><b>${p.blz || t("unrated")}</b><span>${t("blz")}</span></div></div>`;
+}
+function openLuz(j, index){
+  closeLuz();
+  const fotos = j.photos;
+  const el = document.createElement("div");
+  el.id = "luz";
+  el.className = "luz";
+  el.setAttribute("role", "dialog");
+  el.setAttribute("aria-modal", "true");
+  el.innerHTML = `<button type="button" class="luz-x">${t("close")}</button>
+    ${fotos.length > 1 ? `<button type="button" class="luz-nav prev" aria-label="${t("prev")}">‹</button><button type="button" class="luz-nav next" aria-label="${t("next")}">›</button>` : ""}
+    <img alt="" referrerpolicy="no-referrer">
+    <p class="luz-cap"></p>
+    <a class="luz-open" target="_blank" rel="noopener">${t("fotoOpen")}</a>`;
+  document.body.appendChild(el);
+  document.body.style.overflow = "hidden";
+  const img = el.querySelector("img"), cap = el.querySelector(".luz-cap"), open = el.querySelector(".luz-open");
+  let i = index;
+  function show(n){
+    i = (n + fotos.length) % fotos.length;
+    const f = fotos[i];
+    img.alt = t("fotoAlt", { name: j.name, n: String(f.round) });
+    cap.textContent = fotoCaption(f);
+    open.href = "https://drive.google.com/file/d/" + encodeURIComponent(f.driveId) + "/view";
+    img.src = fotoUrl(f.driveId, 1200);
+  }
+  img.onerror = () => { cap.textContent = t("fotoMiss"); };
+  show(i);
+  el.querySelector(".luz-x").onclick = closeLuz;
+  el.onclick = e => { if (e.target === el) closeLuz(); };
+  const prev = el.querySelector(".prev"), next = el.querySelector(".next");
+  if (prev) prev.onclick = e => { e.stopPropagation(); show(i - 1); };
+  if (next) next.onclick = e => { e.stopPropagation(); show(i + 1); };
+  let x0 = null;
+  el.ontouchstart = e => { x0 = e.changedTouches[0].clientX; };
+  el.ontouchend = e => {
+    if (x0 == null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (dx > 60) show(i - 1);
+    else if (dx < -60) show(i + 1);
+    x0 = null;
+  };
+  el._onKey = e => {
+    if (e.key === "Escape") closeLuz();
+    else if (e.key === "ArrowLeft") show(i - 1);
+    else if (e.key === "ArrowRight") show(i + 1);
+  };
+  document.addEventListener("keydown", el._onKey);
+  el.querySelector(".luz-x").focus();
+}
+async function viewFotoJugador(key){
+  const j = GAL.byKey[key] || GAL.byKey[decodeURIComponent(key)];
+  if (!j) {
+    document.title = t("fotosT") + " · Mi FIDE América";
+    $app.innerHTML = `<button class="btn btn-l" id="fotoBack">${t("back")}</button><div class="empty">${t("fotosMissPlayer")}</div>`;
+    document.getElementById("fotoBack").onclick = () => go("#/fotos");
+    return;
+  }
+  document.title = j.name + " · Mi FIDE América";
+  const first = j.photos[0];
+  const av = first
+    ? `<img class="avatar foto-av" alt="" referrerpolicy="no-referrer" src="${esc(fotoUrl(first.driveId, 200))}">`
+    : `<div class="avatar">${esc(initials(j.name))}</div>`;
+  const meta = [fedName(j.fed), j.category].filter(Boolean).join(" · ");
+  const idLine = j.fideId ? `<p class="pmeta">FIDE ID ${esc(j.fideId)}</p>` : "";
+  const titleChips = (j.titles || []).map(x => `<span class="chip">${esc(x)}</span>`).join("");
+  $app.innerHTML = `<button class="btn btn-l" id="fotoBack">${t("back")}</button>
+   <div class="card"><div class="profile">${av}<div><p class="pname">${esc(j.name)}</p><p class="pmeta">${esc(meta)}</p>${idLine}</div></div>
+    <div id="fideBits">${titleChips ? `<div class="chips">${titleChips}</div>` : ""}</div></div>
+   <div class="card"><h2>${esc(GAL.event.title)}</h2><p class="small">${esc(GAL.event.place)} · ${esc(fotoCountLabel(j.photos.length))}</p>
+    <div class="galeria">${j.photos.map((f, i) => `<button type="button" class="foto" data-i="${i}">
+      <img alt="${esc(t("fotoAlt", { name: j.name, n: String(f.round) }))}" referrerpolicy="no-referrer" decoding="async" loading="${i < 2 ? "eager" : "lazy"}" src="${esc(fotoUrl(f.driveId, 640))}">
+      <span class="foto-cap"><b>${esc(t("roundN", { n: String(f.round) }))}</b><span>${esc([f.table ? t("mesaN", { n: String(f.table) }) : "", colorLabel(f.color)].filter(Boolean).join(" · "))}</span></span>
+    </button>`).join("")}</div></div>`;
+  const back = document.getElementById("fotoBack");
+  back.onclick = () => history.length > 1 ? history.back() : go("#/fotos");
+  const avatar = $app.querySelector(".foto-av");
+  if (avatar) avatar.onerror = () => { avatar.replaceWith(Object.assign(document.createElement("div"), { className: "avatar", textContent: initials(j.name) })); };
+  $app.querySelectorAll(".foto img").forEach(img => {
+    img.onerror = () => {
+      const miss = document.createElement("div");
+      miss.className = "foto-miss";
+      miss.textContent = t("fotoMiss");
+      img.replaceWith(miss);
+    };
+  });
+  $app.querySelectorAll(".foto").forEach(b => b.onclick = () => openLuz(j, Number(b.dataset.i)));
+  if (j.fideId) {
+    const wanted = j.key;
+    lookup(j.fideId).then(p => {
+      const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+      const here = parts[0] === "fotos" ? decodeURIComponent(parts[1] || "") : "";
+      const slot = document.getElementById("fideBits");
+      if (p && slot && here === wanted) slot.innerHTML = fideBits(p);
+    }).catch(() => {});
+  }
+}
+
 async function route(){
+  closeLuz();
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   window.scrollTo(0, 0);
+  document.title = "Mi FIDE América · Beta";
   try {
+    if (parts[0] === "fotos") {
+      try { await loadGaleria(); }
+      catch (e) {
+        $app.innerHTML = `<button class="btn btn-l" id="fotoHome">${t("back")}</button><div class="empty">${t("fotosErr")}</div>`;
+        document.getElementById("fotoHome").onclick = () => go("#/");
+        return;
+      }
+      if (parts[1]) return await viewFotoJugador(parts[1]);
+      return viewFotos();
+    }
     if (parts[0] === "registros") return viewRegs();
     if (["p","d","e"].includes(parts[0]) && parts[1]) {
       if (!P || P.id !== parts[1]) P = await lookup(parts[1]);
@@ -378,5 +654,8 @@ document.getElementById("langBtn").onclick = () => { lang = lang === "es" ? "en"
 document.querySelector("[data-go=home]").onclick = e => { e.preventDefault(); go("#/"); };
 window.addEventListener("hashchange", route);
 applyStatic();
-loadEvents().then(route).catch(e => { console.error(e); $app.innerHTML = `<div class="empty">Error cargando eventos.</div>`; });
+Promise.all([
+  loadEvents(),
+  loadGaleria().catch(e => { console.warn(e); GAL = null; })
+]).then(route).catch(e => { console.error(e); $app.innerHTML = `<div class="empty">Error cargando eventos.</div>`; });
 })();
